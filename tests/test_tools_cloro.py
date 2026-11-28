@@ -47,6 +47,7 @@ def test_class():
         "bing_ai_mode",
         "chatgpt",
         "gemini",
+        "meta_ai",
     ]
 
 
@@ -193,6 +194,7 @@ def test_search_include_ads_without_ads(post):
         ("bing_ai_mode", "/v1/monitor/bing/aimode", "bing_ai_mode"),
         ("chatgpt", "/v1/monitor/chatgpt", "chatgpt"),
         ("gemini", "/v1/monitor/gemini", "gemini"),
+        ("meta_ai", "/v1/monitor/meta-ai", "meta_ai"),
     ],
 )
 @patch("llama_index.tools.cloro.base.httpx.post")

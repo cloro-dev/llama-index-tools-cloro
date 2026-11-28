@@ -12,6 +12,7 @@ engine or an AI assistant for a query and a country, and returns the result as s
 | `bing_ai_mode` | `POST /v1/monitor/bing/aimode` | The Bing AI Mode (Copilot Search in Bing) answer, with its sources | 6 |
 | `chatgpt` | `POST /v1/monitor/chatgpt` | The ChatGPT answer that users see, with its sources | 7 |
 | `gemini` | `POST /v1/monitor/gemini` | The Gemini answer, with its sources | 6 |
+| `meta_ai` | `POST /v1/monitor/meta-ai` | The Meta AI answer, with its sources | 6 |
 
 ## Installation
 
@@ -99,6 +100,8 @@ Each tool returns a list of `Document`. The text is what the agent reads:
   fewer characters. `bing_search` and `bing_ai_mode` refuse a longer query before they send the request.
 - The Bing Search tool gets the first results page. The country sets the Bing market. Bing Search and Bing AI Mode accept all
   countries except CN, KR and RU.
+- Meta AI accepts a prompt of up to 10,000 characters and all countries except CN and RU. Meta AI gives no answer
+  to some "best X" product prompts. `meta_ai` then raises `CloroError`, and a retry does not help.
 - Your plan sets how many requests can run at the same time. A request sent while all slots are busy gets a `429`
   (`CONCURRENCY_LIMIT_EXCEEDED`).
 - An API error raises `CloroError` with the HTTP status, the cloro error code and the message.
