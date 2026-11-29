@@ -39,7 +39,7 @@ class CloroToolSpec(BaseToolSpec):
     cloro tool spec.
 
     Live Google and Bing search results with the optional AI Overview, and the answers that Google AI Mode,
-    Bing AI Mode, ChatGPT and Gemini give to a prompt, with the sources they cite. Each call
+    Bing AI Mode, ChatGPT, Gemini and Meta AI give to a prompt, with the sources they cite. Each call
     loads the live page for the country you choose and uses cloro credits.
     """
 
@@ -50,6 +50,7 @@ class CloroToolSpec(BaseToolSpec):
         "bing_ai_mode",
         "chatgpt",
         "gemini",
+        "meta_ai",
     ]
 
     def __init__(
@@ -235,6 +236,20 @@ class CloroToolSpec(BaseToolSpec):
 
         """
         return self._answer("gemini", "/v1/monitor/gemini", prompt, country)
+
+    def meta_ai(self, prompt: str, country: str | None = None) -> list[Document]:
+        """
+        Ask Meta AI a question and return its answer with the cited sources.
+
+        Args:
+            prompt: The question to ask. At most 10,000 characters.
+            country: Optional ISO 3166-1 alpha-2 country code, for example "GB". CN and RU are not available.
+
+        Returns:
+            One Document with the answer as Markdown, followed by its sources.
+
+        """
+        return self._answer("meta_ai", "/v1/monitor/meta-ai", prompt, country)
 
     def _answer(self, engine: str, path: str, prompt: str, country: str | None) -> list[Document]:
         result = self._post(
