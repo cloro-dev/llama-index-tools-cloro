@@ -21,7 +21,7 @@ pip install llama-index-tools-cloro
 ```
 
 Get an API key at [dashboard.cloro.dev](https://dashboard.cloro.dev/api-keys?utm_source=llama-index-tools-cloro&utm_medium=byok).
-The free plan includes 500 credits each month. Set the key as `CLORO_API_KEY`, or pass `api_key=...`.
+The free plan includes up to 3,000 credits a month. Set the key as `CLORO_API_KEY`, or pass `api_key=...`.
 
 ## Usage
 
