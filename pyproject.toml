@@ -20,7 +20,7 @@ classifiers = [
 dependencies = ["llama-index-core>=0.13.0,<0.15", "httpx>=0.27.0"]
 
 [project.urls]
-Homepage = "https://cloro.dev/?utm_source=llama-index-tools-cloro&utm_medium=byok"
+Homepage = "https://cloro.com/?utm_source=llama-index-tools-cloro&utm_medium=byok"
 Documentation = "https://github.com/cloro-dev/llama-index-tools-cloro#readme"
 Issues = "https://github.com/cloro-dev/llama-index-tools-cloro/issues"
 Source = "https://github.com/cloro-dev/llama-index-tools-cloro"

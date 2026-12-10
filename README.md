@@ -1,7 +1,7 @@
 # llama-index-tools-cloro
 
 [LlamaIndex](https://www.llamaindex.ai) tools for
-[cloro](https://cloro.dev/?utm_source=llama-index-tools-cloro&utm_medium=byok). cloro loads the live page of a search
+[cloro](https://cloro.com/?utm_source=llama-index-tools-cloro&utm_medium=byok). cloro loads the live page of a search
 engine or an AI assistant for a query and a country, and returns the result as structured data.
 
 | Tool | cloro endpoint | Returns | Credits per call |
@@ -20,7 +20,7 @@ engine or an AI assistant for a query and a country, and returns the result as s
 pip install llama-index-tools-cloro
 ```
 
-Get an API key at [dashboard.cloro.dev](https://dashboard.cloro.dev/api-keys?utm_source=llama-index-tools-cloro&utm_medium=byok).
+Get an API key at [dashboard.cloro.com](https://dashboard.cloro.com/api-keys?utm_source=llama-index-tools-cloro&utm_medium=byok).
 The free plan includes up to 3,000 credits a month. Set the key as `CLORO_API_KEY`, or pass `api_key=...`.
 
 ## Usage
@@ -113,7 +113,7 @@ uv run --with 'llama-index-core>=0.13,<0.15' --with httpx --with pytest -- pytho
 ```
 
 The tests mock the network. The API reference is at
-[cloro.dev/docs](https://cloro.dev/docs?utm_source=llama-index-tools-cloro&utm_medium=byok).
+[cloro.com/docs](https://cloro.com/docs?utm_source=llama-index-tools-cloro&utm_medium=byok).
 
 ## License
 
