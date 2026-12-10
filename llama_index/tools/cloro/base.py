@@ -76,7 +76,7 @@ class CloroToolSpec(BaseToolSpec):
         """
         api_key = api_key or os.environ.get("CLORO_API_KEY")
         if not api_key:
-            raise ValueError("Set CLORO_API_KEY or pass api_key. Get a key at https://dashboard.cloro.dev")
+            raise ValueError("Set CLORO_API_KEY or pass api_key. Get a key at https://dashboard.cloro.com")
         self.api_key = api_key
         self.country = country
         self.timeout = timeout
